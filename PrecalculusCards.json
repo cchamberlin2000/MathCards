@@ -361,6 +361,42 @@
             "question": "The definition of a Logarithmic Function with base <i class='math-font'>a</i>",
             "answer": "`y = log_a(x)` is equivalent to `a^y = x` <br><br> for `x > 0`, `a > 0`, and `a != 1`.",
             "checked": true
+        },
+                {
+            "id": 29,
+            "question": "The Inverse Properties of Logarithms",
+            "answer": "`log_a(a^x) = x` <br><br> `a^(log_a(x)) = x`",
+            "checked": true
+        },
+        {
+            "id": 30,
+            "question": "The Product Rule of Logarithms",
+            "answer": "`log_a(MN) = log_a(M) + log_a(N)`",
+            "checked": true
+        },
+        {
+            "id": 31,
+            "question": "The Quotient Rule of Logarithms",
+            "answer": "`log_a(M/N) = log_a(M) - log_a(N)`",
+            "checked": true
+        },
+        {
+            "id": 32,
+            "question": "The Power Rule of Logarithms",
+            "answer": "`log_a(M^c) = c * log_a(M)`",
+            "checked": true
+        },
+        {
+            "id": 33,
+            "question": "The Change-of-Base Formula",
+            "answer": "`log_b(M) = (log_a(M))/(log_a(b))`",
+            "checked": true
+        },
+        {
+            "id": 34,
+            "question": "The One-to-One Property of Exponents and Logarithms for `a > 0` and `a != 1`",
+            "answer": "If `a^M = a^N`, then `M = N`. <br><br> If `log_a(M) = log_a(N)`, then `M = N`.",
+            "checked": true
         }
 
     ]
