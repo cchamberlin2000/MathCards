@@ -370,8 +370,8 @@
         },
         {
             "id": 62,
-            "question": "Reduced Row Echelon Form (RREF) vs. Gaussian Elimination",
-            "answer": "<b>Gaussian Elimination:</b> Use elementary row operations to transform the augmented matrix into <b>Row Echelon Form (REF)</b>, then use back-substitution to solve for the variables.",
+            "question": "Solving a linear system using Gaussian Elimination",
+            "answer": "<ol><li>1. Write the <b>augmented matrix</b> for the system of linear equations.</li><li>2. Use <b>Gaussian Elimination</b> (a very particular procedure) to transform the system's augmented matrix into <b>Row Echelon Form (REF)</b>.</li><li>3. Write down the system of equations corresponding to the REF matrix and use <b>back-substitution</b> to solve for the variables.</li></ol>",
             "checked": true
         }
     ]
