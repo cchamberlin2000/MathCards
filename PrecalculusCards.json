@@ -344,10 +344,10 @@
             "answer": "Show that `f(g(x))=x` <br><br> AND <br><br> `g(f(x))=x`.",
             "checked": true
         },
-{
+        {
             "id": 58,
-            "question": "Steps for Finding the Inverse of a Function `f(x)`",
-            "answer": "1. Verify that `f` is a one-to-one function using the HLT. <br><br> 2. Substitute `y` for `f(x)`. <br><br> 3. Interchange `x` and `y`. <br><br> 4. Solve for `y` in terms of `x`. <br><br> 5. Substitute `f^(-1)(x)` for `y`. <br><br> <i>(Note: Restrict the domain of `f^(-1)` to match the range of `f` if necessary.)</i>",
+            "question": "Steps for finding the inverse of a given function defined using a formula `y=f(x)`",
+            "answer": "<ol><li>1. Verify that the function `f(x)` is one-to-one (use HLT).</li><li>2. Replace `f(x)` with `y` in the equation.</li><li>3. Interchange `x` and `y`.</li><li>4. Solve the new equation for `y` in terms of `x`.</li><li>5. Replace `y` with the inverse function notation `f^(-1)(x)`.</li></ol>",
             "checked": true
         },              
         {
