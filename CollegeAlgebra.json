@@ -50,14 +50,12 @@
             "answer": "`(rise)/(run) = (y_2 - y_1)/(x_2 - x_1)`", 
             "checked": false 
         },
-        
         { 
             "id": 9, 
             "question": "Point-Slope Form of the Equation of a line", 
             "answer": "`y - y_1 = m(x - x_1)`", 
             "checked": false 
         },
-
         { 
             "id": 10, 
             "question": "The Distance Formula", 
@@ -136,112 +134,244 @@
             "answer": "Any polynomial of degree `n >= 1` with complex coefficients has exactly `n` zeros, counting multiplicities.",
             "checked": false
         },
-        	{
+        {
             "id": 23,
             "question": "Vertical Asymptotes of a Rational Function `R(x) = (P(x))/(Q(x))`",
             "answer": "Occur where `Q(x) = 0` (assuming the numerator and denominator have no common factors).",
-            "checked": true
+            "checked": false
         },
         {
             "id": 24,
             "question": "Horizontal Asymptote of a Rational Function `f(x) = (a_n x^n + ...)/(b_m x^m + ...)`",
             "answer": "If `n < m`, the horizontal asymptote is `y = 0`. <br><br> If `n = m`, the horizontal asymptote is `y = a_n/b_m`. <br><br> If `n > m`, there is no horizontal asymptote.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 25,
             "question": "Slant (Oblique) Asymptote of a Rational Function, `R(x) = (P(x))/(Q(x))`",
             "answer": "A rational function has a slant asymptote (SA) if the degree of the numerator is <b>exactly one more</b> than the degree of the denominator. <br><br> The equation of the SA is `y = quotient` upon long division of `P(x)` by `Q(x)`.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 26,
             "question": "The Horizontal Line Test",
             "answer": "A function is one-to-one (1-to-1) if and only if no horizontal line intersects its graph at more than one point. <br><br> <i>(Note: Only one-to-one functions have inverse functions).</i>",
-            "checked": true
+            "checked": false
         },
         {
             "id": 27,
             "question": "The definition of an Exponential Function with base <i class='math-font'>a</i>",
             "answer": "`f(x) = a^x`, where `a > 0`, `a != 1`, and `x` is any real number.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 28,
             "question": "The definition of a Logarithmic Function with base <i class='math-font'>a</i>",
             "answer": "`y = log_a(x)` is equivalent to `a^y = x` <br><br> for `x > 0`, `a > 0`, and `a != 1`.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 29,
             "question": "The Inverse Properties of Logarithms",
             "answer": "`log_a(a^x) = x` <br><br> `a^(log_a(x)) = x`",
-            "checked": true
+            "checked": false
         },
         {
             "id": 30,
             "question": "The Product Rule of Logarithms",
             "answer": "`log_a(MN) = log_a(M) + log_a(N)`",
-            "checked": true
+            "checked": false
         },
         {
             "id": 31,
             "question": "The Quotient Rule of Logarithms",
             "answer": "`log_a(M/N) = log_a(M) - log_a(N)`",
-            "checked": true
+            "checked": false
         },
         {
             "id": 32,
             "question": "The Power Rule of Logarithms",
             "answer": "`log_a(M^c) = c * log_a(M)`",
-            "checked": true
+            "checked": false
         },
         {
             "id": 33,
             "question": "The Change-of-Base Formula",
             "answer": "`log_b(M) = (log_a(M))/(log_a(b))`",
-            "checked": true
+            "checked": false
         },
         {
             "id": 34,
             "question": "The One-to-One Property of Exponents and Logarithms for `a > 0` and `a != 1`",
             "answer": "If `a^M = a^N`, then `M = N`. <br><br> If `log_a(M) = log_a(N)`, then `M = N`.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 35,
             "question": "Exponential Growth and Decay Model",
             "answer": "`N(t) = N_0 e^(kt)` <br><br> where `N_0` is the initial population/amount, `t` is time, and `k` is the continuous rate of growth `(k > 0)` or decay `(k < 0)`.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 36,
             "question": "Compound Interest Formula",
             "answer": "`A = P(1 + r/n)^(nt)` <br><br> where `P` is the principal, `r` is the annual interest rate as a decimal, `n` is the number of compounding periods per year, and `t` is the time in years.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 37,
             "question": "Continuous Compounding Formula",
             "answer": "`A = Pe^(rt)`",
-            "checked": true
+            "checked": false
         },
         {
             "id": 38,
             "question": "Definition of an Inverse Function",
             "answer": "The inverse of a function is obtained by switching its input and output values. This switch results in the flip-flopping of the domain and range.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 39,
             "question": "How to show two functions, `f` and `g`, are inverses",
             "answer": "Show that `f(g(x))=x` <br><br> AND <br><br> `g(f(x))=x`",
-            "checked": true
+            "checked": false
         },
         {
             "id": 40,
             "question": "Steps for finding the inverse of a given function defined using a formula `y=f(x)`",
             "answer": "<ol><li>1. Verify that the function `f(x)` is one-to-one (use HLT).</li><li>2. Replace `f(x)` with `y` in the equation.</li><li>3. Interchange `x` and `y`.</li><li>4. Solve the new equation for `y` in terms of `x`.</li><li>5. Replace `y` with the inverse function notation `f^(-1)(x)`.</li></ol>",
+            "checked": false
+        },
+        {
+            "id": 41,
+            "question": "Geometric Definition of a Parabola",
+            "answer": "The set of all points in a plane that are equidistant from a fixed line (the <b>directrix</b>) and a fixed point (the <b>focus</b>) not on the line.",
+            "checked": true
+        },
+        {
+            "id": 42,
+            "question": "Standard Form of the Equation of a Parabola with Vertex `(h, k)` and Vertical Axis of Symmetry",
+            "answer": "`(x - h)^2 = 4p(y - k)` <br><br> <b>Focus:</b> `(h, k + p)` <br> <b>Directrix:</b> `y = k - p` <br> <b>Axis of symmetry:</b> `x = h` <br><br> <i>(Opens upward if `p > 0`, downward if `p < 0`.)</i>",
+            "checked": true
+        },
+        {
+            "id": 43,
+            "question": "Standard Form of the Equation of a Parabola with Vertex `(h, k)` and Horizontal Axis of Symmetry",
+            "answer": "`(y - k)^2 = 4p(x - h)` <br><br> <b>Focus:</b> `(h + p, k)` <br> <b>Directrix:</b> `x = h - p` <br> <b>Axis of symmetry:</b> `y = k` <br><br> <i>(Opens to the right if `p > 0`, to the left if `p < 0`.)</i>",
+            "checked": true
+        },
+        {
+            "id": 44,
+            "question": "Geometric Definition of an Ellipse",
+            "answer": "The set of all points in a plane, the sum of whose distances from two fixed points (the <b>foci</b>) is a positive constant.",
+            "checked": true
+        },
+        {
+            "id": 45,
+            "question": "Standard Form of the Equation of an Ellipse with Center `(h, k)` and Horizontal Major Axis",
+            "answer": "`(x - h)^2/a^2 + (y - k)^2/b^2 = 1` for `a > b > 0` <br><br> <b>Vertices:</b> `(h ± a, k)` <br> <b>Minor axis endpoints:</b> `(h, k ± b)` <br> <b>Foci:</b> `(h ± c, k)`, where `c^2 = a^2 - b^2`",
+            "checked": true
+        },
+        {
+            "id": 46,
+            "question": "Standard Form of the Equation of an Ellipse with Center `(h, k)` and Vertical Major Axis",
+            "answer": "`(x - h)^2/b^2 + (y - k)^2/a^2 = 1` for `a > b > 0` <br><br> <b>Vertices:</b> `(h, k ± a)` <br> <b>Minor axis endpoints:</b> `(h ± b, k)` <br> <b>Foci:</b> `(h, k ± c)`, where `c^2 = a^2 - b^2`",
+            "checked": true
+        },
+        {
+            "id": 47,
+            "question": "Eccentricity `<i class='math-font'>e</i>` of an Ellipse",
+            "answer": "`e = c/a` <br><br> where `c = sqrt(a^2 - b^2)` and `0 < e < 1`. <br><br> <i>(As `e -> 0`, the ellipse becomes more circular; as `e -> 1`, the ellipse becomes more elongated.)</i>",
+            "checked": true
+        },
+        {
+            "id": 48,
+            "question": "Geometric Definition of a Hyperbola",
+            "answer": "The set of all points in a plane, the difference of whose distances from two fixed points (the <b>foci</b>) is a positive constant.",
+            "checked": true
+        },
+        {
+            "id": 49,
+            "question": "Standard Form of the Equation of a Hyperbola with Center `(h, k)` and Horizontal Transverse Axis",
+            "answer": "`(x - h)^2/a^2 - (y - k)^2/b^2 = 1` <br><br> <b>Vertices:</b> `(h ± a, k)` <br> <b>Conjugate axis endpoints:</b> `(h, k ± b)` <br> <b>Foci:</b> `(h ± c, k)`, where `c^2 = a^2 + b^2` <br> <b>Asymptotes:</b> `y - k = ±(b/a)(x - h)`",
+            "checked": true
+        },
+        {
+            "id": 50,
+            "question": "Standard Form of the Equation of a Hyperbola with Center `(h, k)` and Vertical Transverse Axis",
+            "answer": "`(y - k)^2/a^2 - (x - h)^2/b^2 = 1` <br><br> <b>Vertices:</b> `(h, k ± a)` <br> <b>Conjugate axis endpoints:</b> `(h ± b, k)` <br> <b>Foci:</b> `(h, k ± c)`, where `c^2 = a^2 + b^2` <br> <b>Asymptotes:</b> `y - k = ±(a/b)(x - h)`",
+            "checked": true
+        },
+        {
+            "id": 51,
+            "question": "Eccentricity `<i class='math-font'>e</i>` of a Hyperbola",
+            "answer": "`e = c/a` <br><br> where `c = sqrt(a^2 + b^2)` and `e > 1`. <br><br> <i>(Larger values of `e` correspond to hyperbola branches that open wider.)</i>",
+            "checked": true
+        },
+        {
+            "id": 52,
+            "question": "Transverse and Conjugate Axes Lengths (Hyperbola) vs. Major and Minor Axes Lengths (Ellipse)",
+            "answer": "<b>Ellipse:</b> Major axis length is `2a`; minor axis length is `2b` (where `a > b` and `c^2 = a^2 - b^2`). <br><br> <b>Hyperbola:</b> Transverse axis length is `2a`; conjugate axis length is `2b` (where `c^2 = a^2 + b^2`).",
+            "checked": true
+        },
+        {
+            "id": 53,
+            "question": "Classification of Systems of Linear Equations in Two Variables",
+            "answer": "<ul><li><b>Consistent and Independent:</b> Intersecting lines; <b>exactly one</b> ordered-pair solution `(x, y)`.</li><li><b>Consistent and Dependent:</b> Coincident (same) lines; <b>infinitely many</b> solutions.</li><li><b>Inconsistent:</b> Parallel lines; <b>no solution</b>.</li></ul>",
+            "checked": true
+        },
+        {
+            "id": 54,
+            "question": "Algebraic Methods for Solving a System of Two Equations in Two Variables",
+            "answer": "<b>Substitution Method:</b> Solve one equation for one variable in terms of the other, then substitute that expression into the second equation. <br><br> <b>Elimination (Addition) Method:</b> Multiply one or both equations by nonzero constants so that the coefficients of one variable are opposites, then add the equations to eliminate that variable.",
+            "checked": true
+        },
+        {
+            "id": 55,
+            "question": "Linear Equation in Three Variables and its Geometric Interpretation",
+            "answer": "An equation of the form `Ax + By + Cz = D` (where `A`, `B`, and `C` are not all zero) represents a <b>plane</b> in a three-dimensional coordinate system. <br><br> A solution to a system of three linear equations in three variables is an ordered triple `(x, y, z)` lying on all three planes.",
+            "checked": true
+        },
+        {
+            "id": 56,
+            "question": "Solutions of a Dependent System of Linear Equations",
+            "answer": "When a consistent linear system has infinitely many solutions, set the free variable equal to `c` (or `t`), and express the remaining variable in terms of that parameter.",
+            "checked": true
+        },
+        {
+            "id": 57,
+            "question": "Systems of Nonlinear Equations in two unknowns",
+            "answer": "A system of equations in which at least one equation is nonlinear. <br><br> Solved algebraically via <b>substitution</b> or <b>elimination</b>, and geometrically corresponding to the points of intersection of the graphs (checking for extraneous solutions when squaring or multiplying by variables).",
+            "checked": true
+        },
+        {
+            "id": 58,
+            "question": "Steps for Graphing an Inequality in Two Variables",
+            "answer": "<ol><li>1. Replace the inequality symbol with an equals sign and graph the boundary curve: use a <b>dashed curve</b> for `<` or `>`, and a <b>solid curve</b> for `<=` or `>=`.</li><li>2. Choose a <b>test point</b> not on the boundary curve and substitute it into the original inequality.</li><li>3. If the resulting statement is <b>true</b>, shade the region containing the test point; if <b>false</b>, shade the opposite region.</li></ol>",
+            "checked": true
+        },
+        {
+            "id": 59,
+            "question": "Solution Set of a System of Inequalities",
+            "answer": "The <b>intersection</b> (overlapping shaded region) of the solution sets of all individual inequalities in the system.",
+            "checked": true
+        },
+        {
+            "id": 60,
+            "question": "Elementary Row Operations on an Augmented Matrix",
+            "answer": "<ol><li>1. <b>Switch</b> any two rows</li><li>2. <b>Multiply</b> a row by a nonzero constant </li><li>3. <b>Replace</b> a row with the sum of itself and a multiple of another row.</li></ol> <br> <i>(Performing elementary row operations produces an <b>equivalent</b> system of equations.)</i>",
+            "checked": true
+        },
+        {
+            "id": 61,
+            "question": "Row Echelon Form (REF) of a Matrix",
+            "answer": "<ol><li>1. Any rows consisting entirely of zeros are at the bottom of the matrix.</li><li>2. The first nonzero entry of a row (called a <b>pivot</b>) is to the right of the first nonzero entry of the row above. The pivots appear in a stair-step pattern going down (left to right) in subsequent rows.</li><li>3. Below the pivots, all entries are zero.</li></ol>",
+            "checked": true
+        },
+        {
+            "id": 62,
+            "question": "Reduced Row Echelon Form (RREF) vs. Gaussian Elimination",
+            "answer": "<b>Gaussian Elimination:</b> Use elementary row operations to transform the augmented matrix into <b>Row Echelon Form (REF)</b>, then use back-substitution to solve for the variables.",
             "checked": true
         }
     ]
