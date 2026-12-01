@@ -478,30 +478,24 @@
         },
         {
             "id": 80,
-            "question": "Linear Equation in Three Variables and its Geometric Interpretation",
-            "answer": "An equation of the form `Ax + By + Cz = D` (where `A`, `B`, and `C` are not all zero) represents a <b>plane</b> in a three-dimensional coordinate system. <br><br> A solution to a system of three linear equations in three variables is an ordered triple `(x, y, z)` lying on all three planes.",
-            "checked": true
-        },
-        {
-            "id": 81,
             "question": "Solutions of a Dependent System of Linear Equations",
             "answer": "When a consistent linear system has infinitely many solutions, set the free variable equal to `c` (or `t`), and express the remaining variable in terms of that parameter.",
             "checked": true
         },
         {
-            "id": 82,
+            "id": 81,
             "question": "Systems of Nonlinear Equations in two unknowns",
             "answer": "A system of equations in which at least one equation is nonlinear. <br><br> Solved algebraically via <b>substitution</b> or <b>elimination</b>, and geometrically corresponding to the points of intersection of the graphs (checking for extraneous solutions when squaring or multiplying by variables).",
             "checked": true
         },
         {
-            "id": 83,
+            "id": 82,
             "question": "Steps for Graphing an Inequality in Two Variables",
             "answer": "<ol><li>1. Replace the inequality symbol with an equals sign and graph the boundary curve: use a <b>dashed curve</b> for `<` or `>`, and a <b>solid curve</b> for `<=` or `>=`.</li><li>2. Choose a <b>test point</b> not on the boundary curve and substitute it into the original inequality.</li><li>3. If the resulting statement is <b>true</b>, shade the region containing the test point; if <b>false</b>, shade the opposite region.</li></ol>",
             "checked": true
         },
         {
-            "id": 84,
+            "id": 83,
             "question": "Solution Set of a System of Inequalities",
             "answer": "The <b>intersection</b> (overlapping shaded region) of the solution sets of all individual inequalities in the system.",
             "checked": true
