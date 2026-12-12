@@ -438,7 +438,7 @@
             "id": 73,
             "question": "Determinant of a `2 xx 2` Matrix",
             "answer": "`|A| = |{:[a, b], [c, d]:}| = ad - bc`",
-            "checked": true
+            "checked": false
         },
         {
             "id": 74,
