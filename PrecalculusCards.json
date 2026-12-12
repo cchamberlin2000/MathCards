@@ -18,19 +18,19 @@
             "id": 3, 
             "question": "`n`th term of a geometric sequence.", 
             "answer": "`a_n = a_1 r^(n-1)`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 4, 
             "question": "Sum of the first `n` terms of a geometric series.", 
             "answer": "`S_n = (a_1(1-r^n))/(1-r)` for `r != 1`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 5, 
             "question": "Sum of an infinite geometric series.", 
             "answer": "`S = a_1/(1-r)` for `|r| < 1`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 6, 
@@ -48,25 +48,25 @@
             "id": 8, 
             "question": "Slope of a line", 
             "answer": "`(rise)/(run) = (y_2 - y_1)/(x_2 - x_1)`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 9, 
             "question": "Point-Slope Form of the Equation of a line", 
             "answer": "`y - y_1 = m(x - x_1)`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 10, 
             "question": "The Distance Formula", 
             "answer": "`d = sqrt((run)^2 + (rise)^2)`<br> `= sqrt((x_2 - x_1)^2 + (y_2 - y_1)^2)`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 11, 
             "question": "The Standard Form of the Equation of a Circle", 
             "answer": "`(x - h)^2 + (y - k)^2 = r^2` <br><br> where `(h, k)` is the center of the circle and `r` is the radius.", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 12, 
@@ -84,19 +84,19 @@
             "id": 14, 
             "question": "The Remainder Theorem", 
             "answer": "If `R` is the remainder when `P(x)` is divided by `x - c`, then `R = P(c)`.", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 15, 
             "question": "The Factor Theorem", 
             "answer": "The number `c` is a zero of a polynomial `P(x)` if and only if `x - c` is a factor of `P(x)`.", 
-            "checked": false 
+            "checked": true 
         },
         {
             "id": 16,
             "question": "The Difference Quotient for `y = f(x)`.",
             "answer": "`(f(x+h)-f(x))/h`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 17,
@@ -112,7 +112,7 @@
         },
         {
             "id": 19,
-            "question": "<strong>The Intermediate Value Theorem:</strong>  <br><br> Suppose `P(a) != P(b)`, where `a < b`.",
+            "question": "<strong>The Intermediate Value Theorem:</strong>  <br><br> Suppose for a polynomial `P(x)`, `P(a) != P(b)`, where `a < b`.",
             "answer": "`P(x)` takes on every value between `P(a)` and `P(b)` on the interval `[a, b]`. <br><br> <i>(Note: This implies that if `P(a)` and `P(b)` have opposite signs, there is at least one zero between `a` and `b`.)</i>",
             "checked": false
         },
@@ -120,121 +120,121 @@
             "id": 20,
             "question": "The Rational Zero Theorem.",
             "answer": "If a polynomial `P(x)` has integer coefficients, then every rational zero of `P(x)` is of the form `p/q`, where `p` is a factor of the constant term and `q` is a factor of the leading coefficient.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 21,
             "question": "The Conjugate Pairs Theorem.",
             "answer": "Suppose `P(x)` has real coefficients, then `a + bi` is a zero of `P(x)` if and only if `a - bi` is also a zero.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 22,
             "question": "The Fundamental Theorem of Algebra (FTA).",
             "answer": "Any polynomial of degree `n >= 1` with complex coefficients has exactly `n` zeros, counting multiplicities.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 23,
             "question": "Vertical Asymptotes of a Rational Function `R(x) = (P(x))/(Q(x))`",
             "answer": "Occur where `Q(x) = 0` (assuming the numerator and denominator have no common factors).",
-            "checked": false
+            "checked": true
         },
         {
             "id": 24,
             "question": "Horizontal Asymptote of a Rational Function `f(x) = (a_n x^n + ...)/(b_m x^m + ...)`",
             "answer": "If `n < m`, the horizontal asymptote is `y = 0`. <br><br> If `n = m`, the horizontal asymptote is `y = a_n/b_m`. <br><br> If `n > m`, there is no horizontal asymptote.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 25,
             "question": "Slant (Oblique) Asymptote of a Rational Function, `R(x) = (P(x))/(Q(x))`",
             "answer": "A rational function has a slant asymptote (SA) if the degree of the numerator is <b>exactly one more</b> than the degree of the denominator. <br><br> The equation of the SA is `y = quotient` upon long division of `P(x)` by `Q(x)`.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 26,
             "question": "Converting between Degrees and Radians",
             "answer": "To convert degrees to radians, multiply by `pi / 180^circ`. <br><br> To convert radians to degrees, multiply by `180^circ / pi`.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 27,
             "question": "Arc Length of a Circle",
             "answer": "`s = r theta` <br><br> where `r` is the radius and `theta` is the central angle measured in <b>radians</b>.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 28,
             "question": "Right Triangle Trigonometric Ratios (SOH CAH TOA)",
             "answer": "`sin(theta) = (opp)/(hyp)`,  `csc(theta) = (hyp)/(opp)` <br><br> `cos(theta) = (adj)/(hyp)`,  `sec(theta) = (hyp)/(adj)` <br><br> `tan(theta) = (opp)/(adj)`,  `cot(theta) = (adj)/(opp)`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 29,
             "question": "Reference Angle Definition",
             "answer": "The reference angle `alpha` for any angle `theta` in standard position is the positive acute angle formed by the terminal side of `theta` and the `x`-axis.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 30,
             "question": "Wrapping Function",
             "answer": "The wrapping function maps any real number, `t`, to a point on the unit circle via `W(t)=(cos t, sin t)`. <br><br> It is used to define the trigonometric functions for any real number, `t`.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 31,
             "question": "Even and Odd Properties of Trigonometric Functions",
             "answer": "<b>Even:</b> `cos(-t) = cos(t)` and `sec(-t) = sec(t)` <br><br> <b>Odd:</b> `sin(-t) = -sin(t)`, `csc(-t) = -csc(t)`, `tan(-t) = -tan(t)`, `cot(-t) = -cot(t)`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 32,
             "question": "Amplitude and Period of `y = a sin(bx)` and `y = a cos(bx)`",
             "answer": "<b>Amplitude:</b> `|a|` <br><br> <b>Period:</b> `(2pi) / |b|`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 33,
             "question": "Period of Tangent and Cotangent",
             "answer": "For `y = a tan(bx)` and `y = a cot(bx)`, the <b>Period</b> is `pi / |b|`.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 34,
             "question": "How to find the phase shift for any trig function given by `y = a f(bx - c)`",
             "answer": "Set `bx - c = 0` and solve for `x`. <br><br> The phase shift is `c / b`.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 35,
             "question": "Reciprocal Identities",
             "answer": "`sin x=1/csc x ` <br><br> ` cos x = 1/sec x ` <br><br> `tan x = 1/cot x`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 36,
             "question": "Ratio Identities",
             "answer": "`tan x  = sin x / cos x` <br><br> `cot x = cos x / sin x`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 37,
             "question": "Pythagorean Trigonometric Identities",
             "answer": "`sin^2 x + cos^2 x = 1` <br><br> `1 + tan^2 x = sec^2 x` <br><br> `1 + cot^2 x = csc^2 x`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 38,
             "question": "Sum Identity for Sine",
             "answer": "`sin(alpha + beta) =` <br><br> `sin(alpha)cos(beta) + sin(beta)cos(alpha)` ",
-            "checked": false
+            "checked": true
         },
         {
             "id": 39,
             "question": "Sum Identity for Cosine",
             "answer": "`cos(alpha + beta) =` <br><br> `cos(alpha)cos(beta) - sin(alpha)sin(beta)`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 40,
@@ -252,31 +252,31 @@
             "id": 42,
             "question": "Double-Angle Identity for Sine",
             "answer": "`sin(2theta) = 2sin(theta)cos(theta)`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 43,
             "question": "Double-Angle Identities for Cosine",
             "answer": "`cos(2theta) = cos^2(theta) - sin^2(theta)` <br><br> `cos(2theta) = 1 - 2sin^2(theta)` <br><br> `cos(2theta) = 2cos^2(theta) - 1`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 44,
             "question": "Double-Angle Identity for Tangent",
             "answer": "`tan(2theta) = (2tan(theta)) / (1 - tan^2(theta))`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 45,
             "question": "Power-Reducing Trigonometric Identities",
             "answer": "`sin^2(theta) = (1 - cos(2theta)) / 2` <br><br> `cos^2(theta) = (1 + cos(2theta)) / 2` <br><br> `tan^2(theta) = (1 - cos(2theta)) / (1 + cos(2theta))`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 46,
             "question": "Half-Angle Identities for Sine and Cosine",
             "answer": "`sin(alpha/2) = +- sqrt((1 - cos(alpha)) / 2)` <br><br> `cos(alpha/2) = +- sqrt((1 + cos(alpha)) / 2)` <br><br> <i>(The choice of `+` or `-` depends on the quadrant in which `alpha/2` lies.)</i>",
-            "checked": false
+            "checked": true
         },
         {
             "id": 47,
@@ -288,31 +288,31 @@
             "id": 48,
             "question": "Definition, Domain, and Range of `y = sin^(-1)(x)` (or `y = arcsin(x)`)",
             "answer": "`y = sin^(-1)(x)` if and only if `x = sin(y)` <br><br> <b>Domain:</b> `[-1, 1]` <br><br> <b>Range:</b> `[-pi/2, pi/2]` <br><br> So, `y = sin^(-1)(x)` lies in the first or fourth quadrant.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 49,
             "question": "Definition, Domain, and Range of `y = cos^(-1)(x)` (or `y = arccos(x)`)",
             "answer": "`y = cos^(-1)(x)` if and only if `x = cos(y)` <br><br> <b>Domain:</b> `[-1, 1]` <br><br> <b>Range:</b> `[0, pi]`<br><br> So, `y = cos^(-1)(x)` lies in the first or second quadrant.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 50,
             "question": "Definition, Domain, and Range of `y = tan^(-1)(x)` (or `y = arctan(x)`)",
             "answer": "`y = tan^(-1)(x)` if and only if `x = tan(y)` <br><br> <b>Domain:</b> `(-oo, oo)` <br><br> <b>Range:</b> `(-pi/2, pi/2)` <br><br> So, `y = tan^(-1)(x)` lies in the first or fourth quadrant.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 51,
             "question": "The Law of Sines",
             "answer": "If `A`, `B`, and `C` are the measures of the angles of a triangle, and `a`, `b`, and `c` are the lengths of the sides opposite these angles, then <br><br> `a / sin(A) = b / sin(B) = c / sin(C)`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 52,
             "question": "The Law of Cosines",
             "answer": "`a^2 = b^2 + c^2 - 2bc cos(A)` <br><br> `b^2 = a^2 + c^2 - 2ac cos(B)` <br><br> `c^2 = a^2 + b^2 - 2ab cos(C)`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 53,
@@ -330,25 +330,25 @@
             "id": 55,
             "question": "Definition of an Inverse Function",
             "answer": "The inverse of a function is obtained by switching its input and output values. This switch results in the flip-flopping of the domain and range.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 56,
             "question": "The Horizontal Line Test",
             "answer": "A function is one-to-one (1-to-1) if and only if no horizontal line intersects its graph at more than one point. <br><br> <i>(Note: Only one-to-one functions have inverse functions).</i>",
-            "checked": false
+            "checked": true
         },
         {
             "id": 57,
             "question": "How to show two functions `f` and `g` are inverses",
             "answer": "Show that `f(g(x))=x` <br><br> AND <br><br> `g(f(x))=x`.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 58,
             "question": "Steps for finding the inverse of a given function defined using a formula `y=f(x)`",
             "answer": "<ol><li>1. Verify that the function `f(x)` is one-to-one (use HLT).</li><li>2. Replace `f(x)` with `y` in the equation.</li><li>3. Interchange `x` and `y`.</li><li>4. Solve the new equation for `y` in terms of `x`.</li><li>5. Replace `y` with the inverse function notation `f^(-1)(x)`.</li></ol>",
-            "checked": false
+            "checked": true
         },              
         {
             "id": 59,
@@ -390,7 +390,7 @@
             "id": 65,
             "question": "The Change-of-Base Formula",
             "answer": "`log_b(M) = (log_a(M))/(log_a(b))`",
-            "checked": true
+            "checked": false
         },
         {
             "id": 66,
@@ -402,19 +402,19 @@
             "id": 67,
             "question": "Exponential Growth and Decay Model",
             "answer": "`N(t) = N_0 e^(kt)` <br><br> where `N_0` is the initial population/amount, `t` is time, and `k` is the continuous rate of growth `(k > 0)` or decay `(k < 0)`.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 68,
             "question": "Compound Interest Formula",
             "answer": "`A = P(1 + r/n)^(nt)` <br><br> where `P` is the principal, `r` is the annual interest rate as a decimal, `n` is the number of compounding periods per year, and `t` is the time in years.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 69,
             "question": "Continuous Compounding Formula",
             "answer": "`A = Pe^(rt)`",
-            "checked": true
+            "checked": false
         },
        {
             "id": 70,
@@ -462,7 +462,7 @@
             "id": 77,
             "question": "Transverse and Conjugate Axes Lengths (Hyperbola) vs. Major and Minor Axes Lengths (Ellipse)",
             "answer": "<b>Ellipse:</b> Major axis length is `2a`; minor axis length is `2b`. <br><br> <b>Hyperbola:</b> Transverse axis length is `2a`; conjugate axis length is `2b`.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 78,
@@ -499,7 +499,126 @@
             "question": "Solution Set of a System of Inequalities",
             "answer": "The <b>intersection</b> (overlapping shaded region) of the solution sets of all individual inequalities in the system.",
             "checked": true
+        },
+        {
+            "id": 84,
+            "question": "Elementary Row Operations on an Augmented Matrix",
+            "answer": "<ol><li>1. <b>Switch</b> any two rows.</li><li>2. <b>Multiply</b> a row by a nonzero constant. </li><li>3. <b>Replace</b> a row with the sum of itself and a multiple of another row.</li></ol>",
+            "checked": true
+        },
+        {
+            "id": 85,
+            "question": "Row Echelon Form (REF) of a Matrix",
+            "answer": "<ol><li>1. Any rows consisting entirely of zeros are at the bottom of the matrix.</li><li>2. The first nonzero entry of a row (called a <b>pivot</b>) is to the right of the first nonzero entry of the row above. The pivots appear in a stair-step pattern going down (left to right) in subsequent rows.</li><li>3. Below the pivots, all entries are zero.</li></ol>",
+            "checked": true
+        },
+        {
+            "id": 86,
+            "question": "Solving a linear system using Gaussian Elimination",
+            "answer": "<ol><li>1. Write the <b>augmented matrix</b> for the system of linear equations.</li><li>2. Use <b>Gaussian Elimination</b> (a very particular procedure) to transform the system's augmented matrix into <b>Row Echelon Form (REF)</b>.</li><li>3. Write down the system of equations corresponding to the REF matrix and use <b>back-substitution</b> to solve for the variables.</li></ol>",
+            "checked": true
+        },
+        {
+            "id": 87,
+            "question": "Addition and Subtraction of Matrices",
+            "answer": "Defined only when `A` and `B` have the <b>same order</b> (`m xx n`). Add or subtract corresponding entries.<br><br><i>(The <b>zero matrix</b> `O` consists entirely of `0`s and acts as the additive identity: `A + O = A`.)</i>",
+            "checked": true
+        },
+        {
+            "id": 88,
+            "question": "Scalar Multiplication of a Matrix",
+            "answer": "To multiply a matrix `A` by a real number (scalar) `c`, multiply <b>every entry</b> of `A` by `c` <br><br><i>(The <b>additive inverse</b> of `A` is `-A = (-1)A`.)</i>",
+            "checked": true
+        },
+        {
+            "id": 89,
+            "question": "Matrix Multiplication: Condition for Existence and Order",
+            "answer": "The product `AB` is defined only if the number of <b>columns of `A`</b> equals the number of <b>rows of `B`</b>.<br><br>If `A` is `m xx n` and `B` is `n xx p`, then `AB` has order `m xx p`.<br><br><i>(The inner dimensions must match; the outer dimensions give the order of the product.)</i>",
+            "checked": true
+        },
+        {
+            "id": 90,
+            "question": "Matrix Multiplication: Computing an Entry",
+            "answer": "Formula to compute the entry in row `i` and column `j` of the product `AB`: <br><br> `(ab)_{ij} = (i text(th row) A) cdot (j text(th col. ) B)`<br><br> Note that generally `AB != BA`.",
+            "checked": true
+        },
+        {
+            "id": 91,
+            "question": "Matrix Equation Representation of a Linear System",
+            "answer": "A system of linear equations can be written as the matrix equation `AX = B`, where:<ul><li>`A` is the <b>coefficient matrix</b></li><li>`X` is the column matrix of <b>variables</b></li><li>`B` is the column matrix of <b>constants</b></li></ul>",
+            "checked": true
+        },
+        {
+            "id": 92,
+            "question": "Multiplicative Identity Matrix (`I_n`)",
+            "answer": "The square matrix with `1`s along the <b>main diagonal</b> (top-left to bottom-right) and `0`s everywhere else.<br><br>Example: `I_2 = [[1, 0], [0, 1]]`, `I_3 = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]`<br><br><i>(For any `n xx n` matrix `A`, `A I_n = I_n A = A`.)</i>",
+            "checked": true
+        },
+        {
+            "id": 93,
+            "question": "Multiplicative Inverse of a Square Matrix",
+            "answer": "The matrix `A^(-1)` such that <br>`A A^(-1) = A^(-1) A = I_n`, <br>assuming `A` is invertible.",
+            "checked": true
+        },
+        {
+            "id": 94,
+            "question": "Finding the Inverse of a Matrix (`A^(-1)`) Using Row Operations",
+            "answer": "<ol><li>1. Form the augmented matrix `[A \"|\" I_n]` by placing `I_n` to the right of `A`.</li><li>2. Use elementary row operations to transform the left half `A` into the identity matrix `I_n`.</li><li>3. The resulting right half is `A^(-1)`, producing `[I_n \"|\" A^(-1)]`.</li></ol><br><i>(If a row of all zeros appears on the left side, `A` has no inverse.)</i>",
+            "checked": true
+        },
+        {
+            "id": 95,
+            "question": "Formula for the Inverse of a `2 xx 2` Matrix",
+            "answer": "If `A = [[a, b], [c, d]]` and `ad - bc != 0`, then:<br>`A^(-1) = 1/(ad - bc) [[d, -b], [-c, a]]`<br><br><i>(Swap the main diagonal entries, negate the off-diagonal entries, and divide by `ad - bc`. If `ad - bc = 0`, then `A` is singular and has no inverse.)</i>",
+            "checked": true
+        },
+        {
+            "id": 96,
+            "question": "Solving a Linear System Using the Inverse Method",
+            "answer": "<ol><li>1. Must be an `n xx n` linear system of equations with a unique solution and coefficient matrix `A`.<br><br> </li><li>2. Compute `X = A^(-1)B`.</i>",
+            "checked": true
+        },
+        {
+            "id": 97,
+            "question": "Determinant of a `2 xx 2` Matrix",
+            "answer": "`|A| = |{:[a, b], [c, d]:}| = ad - bc`",
+            "checked": true
+        },
+        {
+            "id": 98,
+            "question": "Minor of an Entry in a Square Matrix",
+            "answer": "The <b>minor</b> `M_(ij)` of the entry `a_(ij)` is the determinant of the sub-matrix formed by <b>deleting row `i` and column `j`</b> of `A`.<br><br><b>Cofactor:</b> `C_(ij)` is the signed minor.",
+            "checked": true
+        },
+        {
+            "id": 99,
+            "question": "Evaluating a Determinant of a `3 xx 3` Matrix by Expanding by Cofactors",
+            "answer": "<ul><li>Along row `i`: `|A| = a_(i1)C_(i1) + a_(i2)C_(i2) + a_(i3)C_(i3)`</li><li>Along column `j`: `|A| = a_(1j)C_(1j) + a_(2j)C_(2j) +a_(3j)C_(3j)`</li></ul><i>(Tip: Expand along the row or column with the <b>most zeros</b>.)</i>",
+            "checked": true
+        },
+        {
+            "id": 100,
+            "question": "Properties of Determinants",
+            "answer": "<ul><li>1. <b>Switching</b> two rows (or columns) multiplies the determinant by `-1` (changes its sign).</li><li>2. <b>Multiplying</b> a row (or column) by a constant `k` multiplies the determinant by `k`.</li><li>3. <b>Replacing</b> a row (or column) with the sum of itself and a multiple of another row (or column) leaves the determinant <b>unchanged</b>.</li><li>4. `|AB| = |A||B|`</li></ul>",
+            "checked": true
+        },
+        {
+            "id": 101,
+            "question": "Determinant of a Triangular Matrix",
+            "answer": "For a triangular matrix `A`, `|A|` equals the product of the main diagonal entries.",
+            "checked": true
+        },
+        {
+            "id": 102,
+            "question": "Condition for a Square Matrix to Have a Multiplicative Inverse",
+            "answer": "A square matrix `A` has a multiplicative inverse `A^(-1)` if and only if `det(A) != 0`.",
+            "checked": true
+        },
+        {
+        "id": 103,
+        "question": "Partial Fraction Decomposition Setup",
+        "answer": "<img src=\"PFD_QuickRef.png\" alt=\"\" style=\"max-width: 100%; max-height: 100%; height: auto; display: block; margin: 0 auto;\"><div class=\"sr-only\" style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); clip-path: inset(50%); white-space: nowrap; border: 0;\"><table><caption>Partial Fraction Decomposition Setup</caption><thead><tr><th scope=\"col\">Factor in Denominator</th><th scope=\"col\">Term(s) in Partial Fraction Decomposition</th></tr></thead><tbody><tr><td>a x plus b (non-repeated linear)</td><td>A over (a x plus b)</td></tr><tr><td>(a x plus b) to the m power (repeated linear, multiplicity m)</td><td>A sub 1 over (a x plus b), plus A sub 2 over (a x plus b) squared, plus ellipsis, plus A sub m over (a x plus b) to the m power</td></tr><tr><td>a x squared plus b x plus c (non-repeated irreducible quadratic)</td><td>(A x plus B) over (a x squared plus b x plus c)</td></tr><tr><td>(a x squared plus b x plus c) to the m power (repeated irreducible quadratic, multiplicity m)</td><td>(A sub 1 x plus B sub 1) over (a x squared plus b x plus c), plus (A sub 2 x plus B sub 2) over (a x squared plus b x plus c) squared, plus ellipsis, plus (A sub m x plus B sub m) over (a x squared plus b x plus c) to the m power</td></tr></tbody></table></div>",
+        "checked": true
         }
-
     ]
 }
