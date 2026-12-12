@@ -18,19 +18,19 @@
             "id": 3, 
             "question": "<i class='math-font'>n</i>th term of a geometric sequence.", 
             "answer": "`a_n = a_1 r^(n-1)`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 4, 
             "question": "Sum of the first <i class='math-font'>n</i> terms of a geometric series.", 
             "answer": "`S_n = (a_1(1-r^n))/(1-r)` for `r != 1`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 5, 
             "question": "Sum of an infinite geometric series.", 
             "answer": "`S = a_1/(1-r)` for `|r| < 1`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 6, 
@@ -42,31 +42,31 @@
             "id": 7, 
             "question": "The Pythagorean theorem", 
             "answer": " `a^2 + b^2 = c^2`, where `c` is the hypotenuse of a right triangle and `a` and `b` are the lengths of the other two sides.", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 8, 
             "question": "Slope of a line", 
             "answer": "`(rise)/(run) = (y_2 - y_1)/(x_2 - x_1)`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 9, 
             "question": "Point-Slope Form of the Equation of a line", 
             "answer": "`y - y_1 = m(x - x_1)`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 10, 
             "question": "The Distance Formula", 
             "answer": "`d = sqrt((run)^2 + (rise)^2)`<br> `= sqrt((x_2 - x_1)^2 + (y_2 - y_1)^2)`", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 11, 
             "question": "The Standard Form of the Equation of a Circle", 
             "answer": "`(x - h)^2 + (y - k)^2 = r^2` <br><br> where `(h, k)` is the center of the circle and `r` is the radius.", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 12, 
@@ -78,25 +78,25 @@
             "id": 13, 
             "question": "<strong>The Quadratic Formula:</strong>  <br><br> The solutions of the quadratic equation `ax^2 + bx + c = 0` are given by", 
             "answer": "`x = (-b ± sqrt(b^2 - 4ac))/(2a)`", 
-            "checked": false 
+            "checked": true 
         },   
         { 
             "id": 14, 
             "question": "The Remainder Theorem", 
             "answer": "If `R` is the remainder when `P(x)` is divided by `x - c`, then `R = P(c)`.", 
-            "checked": false 
+            "checked": true 
         },
         { 
             "id": 15, 
             "question": "The Factor Theorem", 
             "answer": "The number `c` is a zero of a polynomial `P(x)` if and only if `x - c` is a factor of `P(x)`.", 
-            "checked": false 
+            "checked": true 
         },
         {
             "id": 16,
             "question": "The Difference Quotient for `y = f(x)`.",
             "answer": "`(f(x+h)-f(x))/h`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 17,
@@ -112,7 +112,7 @@
         },
         {
             "id": 19,
-            "question": "<strong>The Intermediate Value Theorem:</strong>  <br><br> Suppose `P(a) != P(b)`, where `a < b`.",
+            "question": "<strong>The Intermediate Value Theorem:</strong>  <br><br> For a polynomial `P(x)`, suppose `P(a) != P(b)`, where `a < b`.",
             "answer": "`P(x)` takes on every value between `P(a)` and `P(b)` on the interval `[a, b]`. <br><br> <i>(Note: This implies that if `P(a)` and `P(b)` have opposite signs, there is at least one zero between `a` and `b`.)</i>",
             "checked": false
         },
@@ -120,97 +120,97 @@
             "id": 20,
             "question": "The Rational Zero Theorem.",
             "answer": "If a polynomial `P(x)` has integer coefficients, then every rational zero of `P(x)` is of the form `p/q`, where `p` is a factor of the constant term and `q` is a factor of the leading coefficient.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 21,
             "question": "The Conjugate Pairs Theorem.",
             "answer": "Suppose `P(x)` has real coefficients, then `a + bi` is a zero of `P(x)` if and only if `a - bi` is also a zero.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 22,
             "question": "The Fundamental Theorem of Algebra (FTA).",
             "answer": "Any polynomial of degree `n >= 1` with complex coefficients has exactly `n` zeros, counting multiplicities.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 23,
             "question": "Vertical Asymptotes of a Rational Function `R(x) = (P(x))/(Q(x))`",
             "answer": "Occur where `Q(x) = 0` (assuming the numerator and denominator have no common factors).",
-            "checked": false
+            "checked": true
         },
         {
             "id": 24,
             "question": "Horizontal Asymptote of a Rational Function `f(x) = (a_n x^n + ...)/(b_m x^m + ...)`",
             "answer": "If `n < m`, the horizontal asymptote is `y = 0`. <br><br> If `n = m`, the horizontal asymptote is `y = a_n/b_m`. <br><br> If `n > m`, there is no horizontal asymptote.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 25,
             "question": "Slant (Oblique) Asymptote of a Rational Function, `R(x) = (P(x))/(Q(x))`",
             "answer": "A rational function has a slant asymptote (SA) if the degree of the numerator is <b>exactly one more</b> than the degree of the denominator. <br><br> The equation of the SA is `y = quotient` upon long division of `P(x)` by `Q(x)`.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 26,
             "question": "The Horizontal Line Test",
             "answer": "A function is one-to-one (1-to-1) if and only if no horizontal line intersects its graph at more than one point. <br><br> <i>(Note: Only one-to-one functions have inverse functions).</i>",
-            "checked": false
+            "checked": true
         },
         {
             "id": 27,
             "question": "The definition of an Exponential Function with base <i class='math-font'>a</i>",
             "answer": "`f(x) = a^x`, where `a > 0`, `a != 1`, and `x` is any real number.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 28,
             "question": "The definition of a Logarithmic Function with base <i class='math-font'>a</i>",
             "answer": "`y = log_a(x)` is equivalent to `a^y = x` <br><br> for `x > 0`, `a > 0`, and `a != 1`.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 29,
             "question": "The Inverse Properties of Logarithms",
             "answer": "`log_a(a^x) = x` <br><br> `a^(log_a(x)) = x`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 30,
             "question": "The Product Rule of Logarithms",
             "answer": "`log_a(MN) = log_a(M) + log_a(N)`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 31,
             "question": "The Quotient Rule of Logarithms",
             "answer": "`log_a(M/N) = log_a(M) - log_a(N)`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 32,
             "question": "The Power Rule of Logarithms",
             "answer": "`log_a(M^c) = c * log_a(M)`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 33,
             "question": "The Change-of-Base Formula",
             "answer": "`log_b(M) = (log_a(M))/(log_a(b))`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 34,
             "question": "The One-to-One Property of Exponents and Logarithms for `a > 0` and `a != 1`",
             "answer": "If `a^M = a^N`, then `M = N`. <br><br> If `log_a(M) = log_a(N)`, then `M = N`.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 35,
             "question": "Exponential Growth and Decay Model",
             "answer": "`N(t) = N_0 e^(kt)` <br><br> where `N_0` is the initial population/amount, `t` is time, and `k` is the continuous rate of growth `(k > 0)` or decay `(k < 0)`.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 36,
@@ -228,25 +228,25 @@
             "id": 38,
             "question": "Definition of an Inverse Function",
             "answer": "The inverse of a function is obtained by switching its input and output values. This switch results in the flip-flopping of the domain and range.",
-            "checked": false
+            "checked": true
         },
         {
             "id": 39,
             "question": "How to show two functions, `f` and `g`, are inverses",
             "answer": "Show that `f(g(x))=x` <br><br> AND <br><br> `g(f(x))=x`",
-            "checked": false
+            "checked": true
         },
         {
             "id": 40,
             "question": "Steps for finding the inverse of a given function defined using a formula `y=f(x)`",
             "answer": "<ol><li>1. Verify that the function `f(x)` is one-to-one (use HLT).</li><li>2. Replace `f(x)` with `y` in the equation.</li><li>3. Interchange `x` and `y`.</li><li>4. Solve the new equation for `y` in terms of `x`.</li><li>5. Replace `y` with the inverse function notation `f^(-1)(x)`.</li></ol>",
-            "checked": false
+            "checked": true
         },
         {
             "id": 41,
             "question": "Geometric Definition of a Parabola",
             "answer": "The set of all points in a plane that are equidistant from a fixed line (the <b>directrix</b>) and a fixed point (the <b>focus</b>) not on the line.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 42,
@@ -264,7 +264,7 @@
             "id": 44,
             "question": "Geometric Definition of an Ellipse",
             "answer": "The set of all points in a plane, the sum of whose distances from two fixed points (the <b>foci</b>) is a positive constant.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 45,
@@ -282,13 +282,13 @@
             "id": 47,
             "question": "Eccentricity `<i class='math-font'>e</i>` of an Ellipse",
             "answer": "`e = c/a` <br><br> where `c = sqrt(a^2 - b^2)` and `0 < e < 1`. <br><br> <i>(As `e -> 0`, the ellipse becomes more circular; as `e -> 1`, the ellipse becomes more elongated.)</i>",
-            "checked": true
+            "checked": false
         },
         {
             "id": 48,
             "question": "Geometric Definition of a Hyperbola",
             "answer": "The set of all points in a plane, the difference of whose distances from two fixed points (the <b>foci</b>) is a positive constant.",
-            "checked": true
+            "checked": false
         },
         {
             "id": 49,
@@ -306,13 +306,13 @@
             "id": 51,
             "question": "Eccentricity `<i class='math-font'>e</i>` of a Hyperbola",
             "answer": "`e = c/a` <br><br> where `c = sqrt(a^2 + b^2)` and `e > 1`. <br><br> <i>(Larger values of `e` correspond to hyperbola branches that open wider.)</i>",
-            "checked": true
+            "checked": false
         },
         {
             "id": 52,
             "question": "Transverse and Conjugate Axes Lengths (Hyperbola) vs. Major and Minor Axes Lengths (Ellipse)",
             "answer": "<b>Ellipse:</b> Major axis length is `2a`; minor axis length is `2b` (where `a > b` and `c^2 = a^2 - b^2`). <br><br> <b>Hyperbola:</b> Transverse axis length is `2a`; conjugate axis length is `2b` (where `c^2 = a^2 + b^2`).",
-            "checked": true
+            "checked": false
         },
         {
             "id": 53,
@@ -373,6 +373,109 @@
             "question": "Solving a linear system using Gaussian Elimination",
             "answer": "<ol><li>1. Write the <b>augmented matrix</b> for the system of linear equations.</li><li>2. Use <b>Gaussian Elimination</b> (a very particular procedure) to transform the system's augmented matrix into <b>Row Echelon Form (REF)</b>.</li><li>3. Write down the system of equations corresponding to the REF matrix and use <b>back-substitution</b> to solve for the variables.</li></ol>",
             "checked": true
+        },
+        {
+            "id": 63,
+            "question": "Addition and Subtraction of Matrices",
+            "answer": "Defined only when `A` and `B` have the <b>same order</b> (`m xx n`). Add or subtract corresponding entries.<br><br><i>(The <b>zero matrix</b> `O` consists entirely of `0`s and acts as the additive identity: `A + O = A`.)</i>",
+            "checked": true
+        },
+        {
+            "id": 64,
+            "question": "Scalar Multiplication of a Matrix",
+            "answer": "To multiply a matrix `A` by a real number (scalar) `c`, multiply <b>every entry</b> of `A` by `c` <br><br><i>(The <b>additive inverse</b> of `A` is `-A = (-1)A`.)</i>",
+            "checked": true
+        },
+        {
+            "id": 65,
+            "question": "Matrix Multiplication: Condition for Existence and Order",
+            "answer": "The product `AB` is defined only if the number of <b>columns of `A`</b> equals the number of <b>rows of `B`</b>.<br><br>If `A` is `m xx n` and `B` is `n xx p`, then `AB` has order `m xx p`.<br><br><i>(The inner dimensions must match; the outer dimensions give the order of the product.)</i>",
+            "checked": true
+        },
+        {
+            "id": 66,
+            "question": "Matrix Multiplication: Computing an Entry",
+            "answer": "Formula to compute the entry in row `i` and column `j` of the product `AB`: <br><br> `(ab)_{ij} = (i text(th row) A) cdot (j text(th col. ) B)`<br><br> Note that generally `AB != BA`.",
+            "checked": true
+        },
+        {
+            "id": 67,
+            "question": "Matrix Equation Representation of a Linear System",
+            "answer": "A system of linear equations can be written as the matrix equation `AX = B`, where:<ul><li>`A` is the <b>coefficient matrix</b></li><li>`X` is the column matrix of <b>variables</b></li><li>`B` is the column matrix of <b>constants</b></li></ul>",
+            "checked": true
+        },
+        {
+            "id": 68,
+            "question": "Multiplicative Identity Matrix (`I_n`)",
+            "answer": "The square matrix with `1`s along the <b>main diagonal</b> (top-left to bottom-right) and `0`s everywhere else.<br><br>Example: `I_2 = [[1, 0], [0, 1]]`, `I_3 = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]`<br><br><i>(For any `n xx n` matrix `A`, `A I_n = I_n A = A`.)</i>",
+            "checked": true
+        },
+        {
+            "id": 69,
+            "question": "Multiplicative Inverse of a Square Matrix",
+            "answer": "The matrix `A^(-1)` such that <br>`A A^(-1) = A^(-1) A = I_n`, <br>assuming `A` is invertible.",
+            "checked": true
+        },
+        {
+            "id": 70,
+            "question": "Finding the Inverse of a Matrix (`A^(-1)`) Using Row Operations",
+            "answer": "<ol><li>1. Form the augmented matrix `[A \"|\" I_n]` by placing `I_n` to the right of `A`.</li><li>2. Use elementary row operations to transform the left half `A` into the identity matrix `I_n`.</li><li>3. The resulting right half is `A^(-1)`, producing `[I_n \"|\" A^(-1)]`.</li></ol><br><i>(If a row of all zeros appears on the left side, `A` has no inverse.)</i>",
+            "checked": true
+        },
+        {
+            "id": 71,
+            "question": "Formula for the Inverse of a `2 xx 2` Matrix",
+            "answer": "If `A = [[a, b], [c, d]]` and `ad - bc != 0`, then:<br>`A^(-1) = 1/(ad - bc) [[d, -b], [-c, a]]`<br><br><i>(Swap the main diagonal entries, negate the off-diagonal entries, and divide by `ad - bc`. If `ad - bc = 0`, then `A` is singular and has no inverse.)</i>",
+            "checked": true
+        },
+        {
+            "id": 72,
+            "question": "Solving a Linear System Using the Inverse Method",
+            "answer": "<ol><li>1. Must be an `n xx n` linear system of equations with a unique solution and coefficient matrix `A`.<br><br> </li><li>2. Compute `X = A^(-1)B`.</i>",
+            "checked": true
+        },
+        {
+            "id": 73,
+            "question": "Determinant of a `2 xx 2` Matrix",
+            "answer": "`|A| = |{:[a, b], [c, d]:}| = ad - bc`",
+            "checked": true
+        },
+        {
+            "id": 74,
+            "question": "Minor of an Entry in a Square Matrix",
+            "answer": "The <b>minor</b> `M_(ij)` of the entry `a_(ij)` is the determinant of the sub-matrix formed by <b>deleting row `i` and column `j`</b> of `A`.<br><br><b>Cofactor:</b> `C_(ij)` is the signed minor.",
+            "checked": true
+        },
+        {
+            "id": 75,
+            "question": "Evaluating a Determinant of a `3 xx 3` Matrix by Expanding by Cofactors",
+            "answer": "<ul><li>Along row `i`: `|A| = a_(i1)C_(i1) + a_(i2)C_(i2) + a_(i3)C_(i3)`</li><li>Along column `j`: `|A| = a_(1j)C_(1j) + a_(2j)C_(2j) +a_(3j)C_(3j)`</li></ul><i>(Tip: Expand along the row or column with the <b>most zeros</b>.)</i>",
+            "checked": true
+        },
+        {
+            "id": 76,
+            "question": "Properties of Determinants",
+            "answer": "<ul><li>1. <b>Switching</b> two rows (or columns) multiplies the determinant by `-1` (changes its sign).</li><li>2. <b>Multiplying</b> a row (or column) by a constant `k` multiplies the determinant by `k`.</li><li>3. <b>Replacing</b> a row (or column) with the sum of itself and a multiple of another row (or column) leaves the determinant <b>unchanged</b>.</li><li>4. `|AB| = |A||B|`</li></ul>",
+            "checked": true
+        },
+        {
+            "id": 77,
+            "question": "Determinant of a Triangular Matrix",
+            "answer": "For a triangular matrix `A`, `|A|` equals the product of the main diagonal entries.",
+            "checked": true
+        },
+        {
+            "id": 78,
+            "question": "Condition for a Square Matrix to Have a Multiplicative Inverse",
+            "answer": "A square matrix `A` has a multiplicative inverse `A^(-1)` if and only if `det(A) != 0`.",
+            "checked": true
+        },
+        {
+            "id": 79,
+            "question": "Partial Fraction Decomposition Setup",
+            "answer": "<img src=\"PFD_QuickRef.png\" alt=\"\" style=\"max-width: 100%; max-height: 100%; height: auto; display: block; margin: 0 auto;\"><div class=\"sr-only\" style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); clip-path: inset(50%); white-space: nowrap; border: 0;\"><table><caption>Partial Fraction Decomposition Setup</caption><thead><tr><th scope=\"col\">Factor in Denominator</th><th scope=\"col\">Term(s) in Partial Fraction Decomposition</th></tr></thead><tbody><tr><td>a x plus b (non-repeated linear)</td><td>A over (a x plus b)</td></tr><tr><td>(a x plus b) to the m power (repeated linear, multiplicity m)</td><td>A sub 1 over (a x plus b), plus A sub 2 over (a x plus b) squared, plus ellipsis, plus A sub m over (a x plus b) to the m power</td></tr><tr><td>a x squared plus b x plus c (non-repeated irreducible quadratic)</td><td>(A x plus B) over (a x squared plus b x plus c)</td></tr><tr><td>(a x squared plus b x plus c) to the m power (repeated irreducible quadratic, multiplicity m)</td><td>(A sub 1 x plus B sub 1) over (a x squared plus b x plus c), plus (A sub 2 x plus B sub 2) over (a x squared plus b x plus c) squared, plus ellipsis, plus (A sub m x plus B sub m) over (a x squared plus b x plus c) to the m power</td></tr></tbody></table></div>",
+            "checked": true
         }
+
     ]
 }
